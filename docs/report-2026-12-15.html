@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Adolescent Depression &middot; 青少年憂鬱症文獻日報 &middot; 2026年12月15日</title>
+<meta name="description" content="2026年12月15日 青少年憂鬱症文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .footer-links { margin-top: 48px; animation: fadeUp 0.5s ease 0.3s both; display: flex; flex-direction: column; gap: 12px; }
+  .footer-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .footer-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .footer-icon { font-size: 28px; flex-shrink: 0; }
+  .footer-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .footer-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">💙</div>
+    <div class="header-text">
+      <h1>Adolescent Depression &middot; 青少年憂鬱症文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月15日</span>
+        <span class="badge badge-count">📊 15 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻聚焦於青少年憂鬱症的神經生物學標誌物、個人化治療策略及數位介入效果，特別是在情緒調節迴路、遲發性躁動反應、認知彈性及腦影像相關研究方面有顯著進展。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>青少年雙極症風險組在治療中的異常情緒處理迴路</h3>
+          <p class="journal-source">Journal of the American Academy of Child and Adolescent Psychiatry &middot; Aberrant Emotion Processing Circuitry in Youth At Risk for Bipolar Disorder Receiving Treatment.</p>
+          <p>estralopram 加強了高危青少年情緒處理中的 vlPFC-Amygdala 連結，暴露出基線時的前額葉-基底神經節-顱骨迴路生物標誌物，有助於預測藥物誘發躁症風險。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">有雙極症家族史的焦慮/憂鬱青少年 (N=119, 年齡 14.7±1.5 年)</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">艾西他唑侵 (escitalopram) 或安慰劑治療 16 週</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">Placebo 對照</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">治療期間出現躁激憤時的腦連結變化作為躁症不良反應生物標誌物</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">神經科學</span><span class="tag">藥物治療</span><span class="tag">青少年憂鬱症</span><span class="tag">自殺防治</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">🧬</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>青少年典型抑鬱與非典型抑鬱的腦功能與脂質代謝差異</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Static and dynamic alterations of brain regional homogeneity and their associations with lipid metabolism in adolescents with atypical depression.</p>
+          <p>典型抑鬱青少年的大腦靜態與動態功能連結特徵獨特，並與脂質代謝（特別是腦源性營養素）相關，提供潛在生物標誌物。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">患有典型抑鬱 (AD) 的青少年 vs 非典型抑鬱 (NAD) vs 健康對照 (HC)</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無 (觀察性研究)</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">NAD 組與 HC 組比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">左島旁回與中腦靜態連結差異；右額中迴動態連結差異；AD 組腦連結與腦源性營養素負向相關</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">神經影像</span><span class="tag">脂質代謝</span><span class="tag">青少年憂鬱症</span><span class="tag">神經科學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">🌈</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>虛擬實境自我慈悲訓練對抑鬱焦慮症狀之效果</h3>
+          <p class="journal-source">JMIR serious games &middot; Virtual Reality Self-Compassion Training for Elevated Symptoms of Depression and Anxiety: Single-Arm Secondary Analysis of a Sequentially Allocated Controlled Trial.</p>
+          <p>VR 自我慈悲訓練顯示對臨床意義顯著提升的抑鬱焦慮症狀有效，特別是高症狀組別表現出非線性改善軌跡。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">65 位女性大學生 (平均年齡 20.23 年)</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">沉浸式 VR 自我慈悲訓練 (2 節)</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">同一研究中非immersive 干預群被排除</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">抑鬱與焦慮症狀隨訓練時間變化，高症狀組呈現先降後穩定或再降趨勢</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">數位介入</span><span class="tag">青少年憂鬱症</span><span class="tag">認知行為治療</span><span class="tag">虛擬實境</span><span class="tag">焦慮症治療</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">🚨</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>青少年抑鬱症發生風險之預測模型：人中心分層分析</h3>
+          <p class="journal-source">Journal of the American Academy of Child and Adolescent Psychiatry &middot; Age-Based and Person-Centered Stratification of Risk for Suicide in Child Psychiatric Outpatients.</p>
+          <p>透過潛在畫像分析識別高風險青少年畫像，情緒與行為調節障礙是自殺思考與行為的關鍵預測因子，提供分層預防策略。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">兒童 (6-11 歲) 及青少年 (12-17 歲) 精神科門診患者 (N=1436 兒童, N=775 青少年)</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無 (觀察性研究)</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同診斷與症狀維度比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">潛在畫像識別出情緒行為調節差的高風險畫像與自殺思考/行為相關</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">自殺防治</span><span class="tag">憂鬱症治療</span><span class="tag">青少年憂鬱症</span><span class="tag">神經科學</span><span class="tag">臨床實踐</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">😴</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>青少年抑鬱症之睡眠反應性與失眠憂鬱關聯</h3>
+          <p class="journal-source">Sleep medicine &middot; Sleep reactivity and its associations with insomnia and depressive symptoms in adolescents.</p>
+          <p>睡眠反應性與失眠與憂鬱症狀顯著相關，每升高 1 SD 即分別提高 2.89 倍與 2.49 倍患上特定症組風險，作為預防性篩檢重要指標。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">962 位青少年 (學校樣本)</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無 (跨部分析研究)</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">低症狀群 vs 失眠/憂鬱/共病群比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">睡眠反應性分數預測失眠、憂鬱及共病組別成員資格機率顯著提升</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">睡眠與憂鬱</span><span class="tag">青少年憂鬱症</span><span class="tag">篩檢評估</span><span class="tag">公共衛生</span><span class="tag">神經科學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="emoji-icon">🛡️</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>青少年憂鬱症腦免疫表型變異與緩解相關</h3>
+          <p class="journal-source">Brain, behavior, and immunity &middot; Peripheral blood cellular immunophenotype associated with depression and remission in adolescence.</p>
+          <p>性別特異性免疫標誌物與憂鬱緩解相關，男性高風險組表現 CD69 中樞記憶 T 細胞升高，緩解組表現 FOXP3+ CD8+ 髒態細胞基線更高。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">巴西青少年 (平均年齡 15.6 年, N=139, 包含 43 例 MDD)</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">隨訪 3 年 (緩解 vs 持久性憂鬱)</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">低風險 vs 高風險 / MDD vs 非 MDD 比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">性別特異性免疫細胞變異預測憂鬱病程與緩解機率</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">發炎與免疫</span><span class="tag">青少年憂鬱症</span><span class="tag">神經科學</span><span class="tag">基因與表觀遺傳</span><span class="tag">藥物治療</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="emoji-icon">📱</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>青少年問題性社交媒體使用與內在困擾之方向性探討</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Directionality of the relationship between problematic social media use and internalizing problems in adolescents: Methodological considerations regarding the study by Berges et al.</p>
+          <p>文獻探討問題性社交媒體使用與內在困擾間可能為 雙向 或  reciprocal 關係，單一時間點研究難以確立因果方向，未來研究應使用多時間點雙向模型。</p>
+          <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">青少年樣本</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無 (方法論綜討)</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同研究設計與模型比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">強調多時間點雙向模型在界定時間方向性上的必要性</span></div>
+</div>
+          <div class="card-footer">
+            <span class="tag">社會媒體影響</span><span class="tag">青少年憂鬱症</span><span class="tag">心理機制</span><span class="tag">流行病學</span><span class="tag">數位介入</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧘</span>
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>心理彈性預測中國青少年 6 月內的心理困擾</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>心理彈性是預測青少年心理困擾發病與復原的重要可改因子，認知脫離與承諾行為為獨立預測因子。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">心理介入</span><span class="tag">青少年憂鬱症</span><span class="tag">長itudinal study</span><span class="tag">認知行為治療</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>青少年以 atypical depression 診斷為例的腦功能與脂質代謝研究</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>重複條目，已列入 top_picks。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">神經影像</span><span class="tag">脂質代謝</span><span class="tag">青少年憂鬱症</span><span class="tag">神經科學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🕹️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>家庭功能、憂鬱症與網路遊戲依戀在青少年中的關聯網絡分析</h3>
+          <p class="journal-source">Psychiatry research</p>
+          <p>家庭功能、憂鬱症與網路遊戲依戀在青少年間呈廣正向關聯，遊戲為「繼續」與「棄其他活動」為最核心節點。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">家庭因素</span><span class="tag">社交媒體影響</span><span class="tag">青少年憂鬱症</span><span class="tag">網路遊戲依戀</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🛠️</span>
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>大學生應對策略與壓力、憂鬱症與韌性關聯研究</h3>
+          <p class="journal-source">Psychological reports</p>
+          <p>問題導向應對與正向重構與較低憂鬱症與較高韌性相關，逃避導向應與較高壓力與憂鬱症相關。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">應對策略</span><span class="tag">大學生心理健康</span><span class="tag">青少年憂鬱症</span><span class="tag">韌性</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔍</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>跨模態情緒不協調、自閉症特質與青少年焦慮憂鬱症狀</h3>
+          <p class="journal-source">JMIR formative research</p>
+          <p>語言與面部信號不協調與憂鬱症狀顯著相關，自閉症特質會 moderating 此關聯，提供數位心理健康評估新思路。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">數位介入</span><span class="tag">自閉症特質</span><span class="tag">青少年憂鬱症</span><span class="tag">情緒辨識</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌍</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>青少年抑鬱症文化適應線上認知行為療法開放試驗研究</h3>
+          <p class="journal-source">JMIR formative research</p>
+          <p>文化適應線上認知行為療法 (iCBT) 顯示症狀減少與維持效果，但保留率挑戰大，提供多元文化群體數位心理治療方案。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">數位介入</span><span class="tag">文化與少數族群</span><span class="tag">青少年憂鬱症</span><span class="tag">認知行為治療</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🏥</span>
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>青少年住院急性精神病房症狀軌跡分析</h3>
+          <p class="journal-source">Child psychiatry and human development</p>
+          <p>住院治療期間症狀顯著改善，但逾 6 週後可能出現反彈，支援短期目標導向住院與量表監測。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症治療</span><span class="tag">住院治療</span><span class="tag">量表監測</span><span class="tag">青少年憂鬱症</span><span class="tag">臨床實踐</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🛡️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>青少年以 double depression / 併發抑鬱為例的腦免疫表型分析</h3>
+          <p class="journal-source">Brain, behavior, and immunity</p>
+          <p>重複條目，已列入 top_picks。</p>
+          <div class="card-footer">
+            <span class="tag">發炎與免疫</span><span class="tag">青少年憂鬱症</span><span class="tag">神經科學</span><span class="tag">基因與表觀遺傳</span><span class="tag">藥物治療</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">憂鬱症治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">20</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">神經科學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:70%"></div></div>
+              <span class="topic-count">14</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">青少年憂鬱症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:65%"></div></div>
+              <span class="topic-count">13</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">數位介入</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:55%"></div></div>
+              <span class="topic-count">11</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">自殺防治</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:30%"></div></div>
+              <span class="topic-count">6</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">憂鬱症治療</span><span class="keyword">青少年心理健康</span><span class="keyword">神經科學</span><span class="keyword">數位介入</span><span class="keyword">自殺防治</span></div></div>
+
+  <div class="footer-links">
+    <a href="https://www.leepsyclinic.com/" class="footer-link" target="_blank" rel="noopener">
+      <span class="footer-icon">🏥</span>
+      <span class="footer-name">李政洋身心診所首頁</span>
+      <span class="footer-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="footer-link" target="_blank" rel="noopener">
+      <span class="footer-icon">📰</span>
+      <span class="footer-name">訂閱電子報</span>
+      <span class="footer-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="footer-link" target="_blank" rel="noopener">
+      <span class="footer-icon">☕</span>
+      <span class="footer-name">Buy me a coffee</span>
+      <span class="footer-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：NVIDIA Nemotron</span>
+    <span><a href="https://github.com/u8901006/adolescent-depression">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
