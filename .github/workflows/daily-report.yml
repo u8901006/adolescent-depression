@@ -81,7 +81,7 @@ jobs:
           node scripts/generate_report.mjs \
             --input papers.json \
             --output docs/report-${{ steps.date.outputs.target }}.html
-        timeout-minutes: 10
+        timeout-minutes: 25
 
       - name: Generate index page
         run: node scripts/generate_index.mjs
