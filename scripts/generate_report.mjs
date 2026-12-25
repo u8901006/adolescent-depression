@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 
 const API_BASE = "https://integrate.api.nvidia.com/v1";
-const MODELS = (process.env.NVIDIA_MODELS || "nvidia/nemotron-3.5-lightning-30b-a3b,deepseek-ai/deepseek-v4.1-flash").split(",").map(s => s.trim()).filter(Boolean);
+const MODELS = (process.env.NVIDIA_MODELS || "nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-3-ultra-550b-a55b").split(",").map(s => s.trim()).filter(Boolean);
 const MAX_TOKENS = 16384;
 const TIMEOUT_MS = 480_000;
 const MAX_RETRIES = 3;
@@ -164,6 +164,10 @@ ${papersText}
         if (!resp.ok) {
           const body = await resp.text().catch(() => "");
           console.error(`[ERROR] HTTP ${resp.status}: ${body.slice(0, 200)}`);
+          if (resp.status >= 500 && attempt < MAX_RETRIES - 1) {
+            await new Promise((r) => setTimeout(r, 15000));
+            continue;
+          }
           break;
         }
 
@@ -181,6 +185,11 @@ ${papersText}
           continue;
         }
         console.error(`[ERROR] ${model} failed: ${e.message}`);
+        // A dropped connection or timeout is usually temporary: try the same model once more.
+        if (attempt === 0) {
+          await new Promise((r) => setTimeout(r, 15000));
+          continue;
+        }
         break;
       }
     }
